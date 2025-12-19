@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Delicious Food, Delivered Fresh</h1>
+        <p>Explore our curated menu designed to bring you the best dining experience with fresh ingredients and bold flavors.</p>
+        <button onclick="location.href='#menu'">View Menu</button>
+    </div>
+
+    <img src="~/images/food.jpg" alt="Dish" />
+</section>
+
+<section id="menu" class="menu-section">
+    <h2>Popular Dishes</h2>
+
+    <div class="menu-grid">
+
+        <!-- Dish 1 -->
+        <div class="menu-card">
+            <img src="~/images/tortellini.jpg" />
+            <div class="info">
+                <h4>Italian Tortellini Pasta</h4>
+                <p>Rich, creamy, and flavorful.</p>
+            </div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="menu-card">
+            <img src="~/images/salmon.jpg" />
+            <div class="info">
+                <h4>Grilled Salmon Steak</h4>
+                <p>Perfectly seasoned and grilled.</p>
+            </div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="menu-card">
+            <img src="~/images/ramen.jpg" />
+            <div class="info">
+                <h4>Ramen Bowl</h4>
+                <p>Warm and comforting.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="reservation" class="reservation-section">
+
+    <div class="reservation-content">
+        <h2>Reserve Your Table</h2>
+        <p>Enjoy a memorable dining experience. Book your table in advance to guarantee your spot!</p>
+        <button class="hero-btn" onclick="location.href='/Reservation'">Reserve Now</button>
+    </div>
+
+</section>
